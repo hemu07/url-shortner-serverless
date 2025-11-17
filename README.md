@@ -77,6 +77,9 @@ give short_code as partition key so that each entry is uniquely identified based
 working fine -- shortcode is "tvlY0q"
 <img width="1906" height="520" alt="image" src="https://github.com/user-attachments/assets/cd12cd1d-606d-4c95-b01c-6b10429ecf05" />
 
+<img width="1906" height="792" alt="image" src="https://github.com/user-attachments/assets/a55ef2db-2bf3-4177-8a85-a689bebf8470" />
+redirect to original when /redirect is tested
+
 <img width="1900" height="748" alt="image" src="https://github.com/user-attachments/assets/75bfab44-f9b9-46e8-85f9-d334816be674" />
 
 
