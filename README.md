@@ -8,18 +8,18 @@ give short_code as partition key so that each entry is uniquely identified based
 - ccreate lambda function to handle the business logic to shortne the url
   ```
   import json
-import boto3
-import string
-import random
+  import boto3
+  import string
+  import random
+  
+  dynamodb = boto3.resource('dynamodb')
+  table = dynamodb.Table('urlshortner')
 
-dynamodb = boto3.resource('dynamodb')
-table = dynamodb.Table('urlshortner')
-
-def generate_short_code():
+  def generate_short_code():
     chars = string.ascii_letters + string.digits
     return ''.join(random.choice(chars) for _ in range(6))
 
-def lambda_handler(event, context):
+  def lambda_handler(event, context):
     http_method = event['httpMethod']
 
     if http_method == 'POST':
